@@ -6,8 +6,6 @@ import org.example.project.domain.src.domain.usecase.RuleEngine
 import org.example.project.models.src.entities.ExpenseType
 import org.example.project.models.src.entities.TripExpense
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 fun main() {
     val tripExpenseManager = RuleEngine(
         rulesRegistry = RuleRegistry(),
